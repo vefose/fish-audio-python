@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.12.1](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.12.0...fish-audio-sdk-v1.12.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **docs:** rewrite the README's HTML comments as MDX comments when copying to the docs site ([#230](https://github.com/fishaudio/fish-audio-python/issues/230)) ([e54d958](https://github.com/fishaudio/fish-audio-python/commit/e54d9586966ed6f5d03a1841d39255f15a639db1))
+
+
+### Documentation
+
+* **dev:** where each cross-SDK rule belongs, and the first shared pages ([#233](https://github.com/fishaudio/fish-audio-python/issues/233)) ([6add6cc](https://github.com/fishaudio/fish-audio-python/commit/6add6cc6d375dd72a08c606752b7fe3bb071413b))
+* **readme:** examples run as written in the daily examples check ([#232](https://github.com/fishaudio/fish-audio-python/issues/232)) ([c4e20c9](https://github.com/fishaudio/fish-audio-python/commit/c4e20c98e057b6284af1ef8477f3b04b81810502))
+* **readme:** mark the blocks the daily examples check cannot run as written ([#223](https://github.com/fishaudio/fish-audio-python/issues/223)) ([e5b5bb3](https://github.com/fishaudio/fish-audio-python/commit/e5b5bb3ca939026b1f956b61dcdf654aa589ef35))
+* say what RequestOptions.max_retries and the WebSocket ping options really do ([#229](https://github.com/fishaudio/fish-audio-python/issues/229)) ([78f53b5](https://github.com/fishaudio/fish-audio-python/commit/78f53b562f2509f10538c7c0b8286a59fa36493c))
+
 ## [1.12.0](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.11.0...fish-audio-sdk-v1.12.0) (2026-12-06)
 
 
